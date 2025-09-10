@@ -1,5 +1,8 @@
 site_name: Content Team Documentation
-site_url: https://content.smaranjitghose.com
+site_url: https://smaranjitghose.github.io/content-team
+repo_url: https://github.com/smaranjitghose/content-team
+repo_name: smaranjitghose/content-team
+edit_uri: edit/master/docs/
 theme:
   name: material
   features:
