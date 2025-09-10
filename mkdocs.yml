@@ -1,0 +1,37 @@
+site_name: Content Team Documentation
+site_url: https://content.smaranjitghose.com
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Guides:
+    - Overview: guides/index.md
+    - Course Development:
+      - Course Creation: guides/course-creation.md
+      - Course Page Creation: guides/course-page-creation.md
+      - Reading Material Creation: guides/reading-material-creation.md
+      - Curriculum Design: guides/curriculum-design.md
+    - Question Management:
+      - Question Vault: guides/question-vault.md
+      - Question Taxonomy: guides/question-taxonomy.md
+    - Assessment Development:
+      - Assessments: guides/assessments.md
+      - MCQ Creation: guides/mcq-creation.md
+      - Coding Questions: guides/coding-question-creation.md
+  - Release Notes: release-notes/index.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
